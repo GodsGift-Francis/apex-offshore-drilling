@@ -1,0 +1,84 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Length 2258 >>
+stream
+0.043 0.098 0.173 rg
+0 742 612 50 re f
+0.961 0.620 0.043 rg
+0 736 612 6 re f
+1 1 1 rg
+BT /F2 19 Tf 42 762 Td (Fleet Status Report) Tj ET
+0.78 0.86 0.95 rg
+BT /F1 10 Tf 42 746 Td (Eight-rig featured fleet dataset) Tj ET
+0.043 0.098 0.173 rg
+BT /F2 13 Tf 42 700 Td (Fleet summary) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 678 Td (Apex Voyager: Drillships, Active / Contracted, Green Canyon, Gulf of Mexico, next) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 662 Td (availability 2028-03-01.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 646 Td (Apex Horizon: Drillships, Warm-Stacked, Takoradi anchorage, Ghana, next availability) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 630 Td (2027-04-15.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 614 Td (Apex Sentinel: Semi-Submersibles, Active / Contracted, Norwegian Sea, Norway, next) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 598 Td (availability 2027-11-15.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 582 Td (Apex Tempest: Semi-Submersibles, Warm-Stacked, Singapore anchorage, next availability) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 566 Td (2027-03-20.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 550 Td (Apex Falcon: Jack-Ups, Available, Ras Laffan, Qatar, next availability 2027-01-15.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 534 Td (Apex Osprey: Jack-Ups, Under Maintenance, Cromarty Firth, Scotland, next availability) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 518 Td (2027-05-15.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 502 Td (Apex Titan 7: Onshore Land Rigs, Available, Rub' al Khali, Oman, next availability) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 486 Td (2027-02-01.) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 470 Td (Apex Nomad 12: Onshore Land Rigs, Active / Contracted, Duri, Sumatra, Indonesia, next) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 454 Td (availability 2027-06-15.) Tj ET
+0.043 0.098 0.173 rg
+BT /F2 13 Tf 42 426 Td (Data note) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 404 Td (The website explorer is wired to src/data/rigs.json. Update that dataset to refresh cards,) Tj ET
+0.12 0.16 0.22 rg
+BT /F1 10.5 Tf 42 388 Td (filters, spec drawers, and RFQ rig selection.) Tj ET
+0.35 0.42 0.52 rg
+BT /F1 8.5 Tf 42 34 Td (Apex Offshore Drilling - private draft document - page 1 of 1) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 5 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+6 0 obj
+<< /Type /Catalog /Pages 5 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000085 00000 n 
+0000000160 00000 n 
+0000002470 00000 n 
+0000002606 00000 n 
+0000002663 00000 n 
+trailer
+<< /Size 7 /Root 6 0 R >>
+startxref
+2712
+%%EOF
