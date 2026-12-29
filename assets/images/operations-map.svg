@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Global operations map</title>
+  <desc id="desc">A stylized dark world map for Apex Offshore Drilling operating regions.</desc>
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102a47"/><stop offset="1" stop-color="#050d19"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="4" fill="#7dd3fc" opacity=".55"/></pattern>
+    <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0 H0 V100" fill="none" stroke="#2d5a87" stroke-width="1.5" opacity=".35"/></pattern>
+  </defs>
+  <rect width="1600" height="900" fill="url(#ocean)"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <g fill="url(#dots)" stroke="#38bdf8" stroke-width="2" stroke-opacity=".35">
+    <!-- North America -->
+    <path d="M105 250 L210 155 L390 120 L520 175 L555 255 L475 330 L405 320 L365 405 L300 455 L250 405 L185 420 L145 340 Z"/>
+    <!-- South America -->
+    <path d="M390 500 L500 470 L575 545 L540 700 L465 805 L415 720 L375 600 Z"/>
+    <!-- Europe -->
+    <path d="M735 205 L815 145 L925 155 L970 225 L900 285 L820 270 L770 320 L720 270 Z"/>
+    <!-- Africa -->
+    <path d="M745 360 L900 330 L1010 405 L980 590 L875 720 L790 640 L735 500 Z"/>
+    <!-- Middle East and Asia -->
+    <path d="M960 300 L1080 235 L1280 205 L1450 270 L1485 390 L1360 470 L1210 450 L1120 540 L1035 455 L955 410 Z"/>
+    <!-- Southeast Asia islands -->
+    <path d="M1160 560 L1260 535 L1345 575 L1305 635 L1190 625 Z"/>
+    <path d="M1335 625 L1435 600 L1490 650 L1425 705 L1350 680 Z"/>
+    <!-- Australia -->
+    <path d="M1260 690 L1415 660 L1495 735 L1435 825 L1290 815 L1225 750 Z"/>
+  </g>
+  <g fill="none" stroke="#f59e0b" stroke-width="3" stroke-dasharray="8 12" opacity=".55">
+    <path d="M330 430 C520 330 650 300 800 285"/>
+    <path d="M800 285 C900 360 930 430 900 545"/>
+    <path d="M900 545 C1040 500 1160 520 1285 590"/>
+    <path d="M330 430 C390 520 430 590 475 675"/>
+    <path d="M800 285 C920 300 1010 340 1065 405"/>
+  </g>
+</svg>
