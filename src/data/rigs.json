@@ -1,0 +1,290 @@
+[
+  {
+    "basin": "Green Canyon",
+    "contract": {
+      "availabilityNext": "2028-03-01",
+      "dayRateEstimate": 485000,
+      "endDate": "2028-02-29",
+      "operator": "Confidential deepwater operator",
+      "startDate": "2026-03-01"
+    },
+    "id": "apex-voyager",
+    "image": "assets/images/rigs/apex-voyager.webp",
+    "imageAlt": "Ultra-deepwater drillship Apex Voyager illuminated at twilight in the Gulf of Mexico",
+    "location": "Green Canyon, Gulf of Mexico",
+    "name": "Apex Voyager",
+    "quickSpecs": {
+      "maxDrillingDepthFt": 40000,
+      "maxWaterDepthFt": 12000,
+      "yearBuilt": 2022
+    },
+    "region": "Gulf of Mexico",
+    "specSheetUrl": "assets/spec-sheets/apex-voyager.pdf",
+    "status": "Active / Contracted",
+    "summary": "Seventh-generation dual-activity drillship configured for high-pressure deepwater development and complex subsea completions.",
+    "technicalSpecs": {
+      "accommodation": "200 personnel",
+      "bopRating": "15,000 psi, 18-3/4 in. seven-ram stack",
+      "classification": "ABS A1, AMS, ACCU, DPS-3",
+      "derrickCapacity": "1,400 short tons",
+      "design": "Samsung 96K dual-activity drillship",
+      "dpClass": "DP3",
+      "drawworks": "3,000 hp active heave-compensated",
+      "mudPumps": "4 \u00d7 2,200 hp triplex pumps",
+      "variableDeckLoad": "25,000 metric tons"
+    },
+    "type": "Drillships"
+  },
+  {
+    "basin": "Tano Basin",
+    "contract": {
+      "availabilityNext": "2027-04-15",
+      "dayRateEstimate": 390000,
+      "endDate": "2027-03-31",
+      "operator": "Uncontracted \u2014 warm-stack preservation",
+      "startDate": "2026-09-15"
+    },
+    "id": "apex-horizon",
+    "image": "assets/images/rigs/apex-horizon.webp",
+    "imageAlt": "Warm-stacked drillship Apex Horizon at anchor off Takoradi, Ghana, with a supply vessel alongside",
+    "location": "Takoradi anchorage, Ghana",
+    "name": "Apex Horizon",
+    "quickSpecs": {
+      "maxDrillingDepthFt": 35000,
+      "maxWaterDepthFt": 10000,
+      "yearBuilt": 2019
+    },
+    "region": "West Africa",
+    "specSheetUrl": "assets/spec-sheets/apex-horizon.pdf",
+    "status": "Warm-Stacked",
+    "summary": "Warm-stacked ultra-deepwater drillship maintained with core marine crew and preserved drilling systems for rapid reactivation.",
+    "technicalSpecs": {
+      "accommodation": "180 personnel",
+      "bopRating": "15,000 psi, 18-3/4 in. six-ram stack",
+      "classification": "DNV 1A1, DYNPOS-AUTRO, DRILL",
+      "derrickCapacity": "1,250 short tons",
+      "design": "Daewoo 12000 enhanced drillship",
+      "dpClass": "DP3",
+      "drawworks": "2,700 hp active heave-compensated",
+      "mudPumps": "4 \u00d7 2,200 hp triplex pumps",
+      "variableDeckLoad": "22,000 metric tons"
+    },
+    "type": "Drillships"
+  },
+  {
+    "basin": "Halten Terrace",
+    "contract": {
+      "availabilityNext": "2027-11-15",
+      "dayRateEstimate": 455000,
+      "endDate": "2027-10-31",
+      "operator": "Confidential North Sea operator",
+      "startDate": "2025-11-01"
+    },
+    "id": "apex-sentinel",
+    "image": "assets/images/rigs/apex-sentinel.webp",
+    "imageAlt": "Harsh-environment semi-submersible Apex Sentinel operating in choppy North Sea water",
+    "location": "Norwegian Sea, Norway",
+    "name": "Apex Sentinel",
+    "quickSpecs": {
+      "maxDrillingDepthFt": 40000,
+      "maxWaterDepthFt": 10000,
+      "yearBuilt": 2021
+    },
+    "region": "North Sea",
+    "specSheetUrl": "assets/spec-sheets/apex-sentinel.pdf",
+    "status": "Active / Contracted",
+    "summary": "Harsh-environment semi-submersible engineered for year-round Norwegian Sea drilling, winterization, and high deck-load operations.",
+    "technicalSpecs": {
+      "accommodation": "160 personnel",
+      "bopRating": "15,000 psi, 18-3/4 in. seven-ram stack",
+      "classification": "DNV 1A1, DYNPOS-AUTRO, DRILL(N)",
+      "derrickCapacity": "1,400 short tons",
+      "design": "Moss Maritime CS60E semi-submersible",
+      "dpClass": "DP3 with 12-point mooring assist",
+      "drawworks": "3,000 hp active heave-compensated",
+      "mudPumps": "4 \u00d7 2,200 hp triplex pumps",
+      "variableDeckLoad": "7,500 metric tons"
+    },
+    "type": "Semi-Submersibles"
+  },
+  {
+    "basin": "Malay Basin mobilization corridor",
+    "contract": {
+      "availabilityNext": "2027-03-20",
+      "dayRateEstimate": 310000,
+      "endDate": "2027-02-28",
+      "operator": "Uncontracted \u2014 warm-stack preservation",
+      "startDate": "2026-08-01"
+    },
+    "id": "apex-tempest",
+    "image": "assets/images/rigs/apex-tempest.webp",
+    "imageAlt": "Semi-submersible Apex Tempest warm-stacked at a Singapore anchorage at dawn",
+    "location": "Singapore anchorage",
+    "name": "Apex Tempest",
+    "quickSpecs": {
+      "maxDrillingDepthFt": 30000,
+      "maxWaterDepthFt": 8000,
+      "yearBuilt": 2016
+    },
+    "region": "Southeast Asia",
+    "specSheetUrl": "assets/spec-sheets/apex-tempest.pdf",
+    "status": "Warm-Stacked",
+    "summary": "DP semi-submersible in warm-stack condition with preserved marine systems and a scoped reactivation program for regional campaigns.",
+    "technicalSpecs": {
+      "accommodation": "150 personnel",
+      "bopRating": "15,000 psi, 18-3/4 in. six-ram stack",
+      "classification": "ABS A1, AMS, ACCU, DPS-3",
+      "derrickCapacity": "1,100 short tons",
+      "design": "GVA 7500 semi-submersible",
+      "dpClass": "DP3",
+      "drawworks": "2,700 hp active heave-compensated",
+      "mudPumps": "3 \u00d7 2,200 hp triplex pumps",
+      "variableDeckLoad": "6,800 metric tons"
+    },
+    "type": "Semi-Submersibles"
+  },
+  {
+    "basin": "North Field offshore sector",
+    "contract": {
+      "availabilityNext": "2027-01-15",
+      "dayRateEstimate": 165000,
+      "endDate": "2027-12-31",
+      "operator": "Available for charter",
+      "startDate": "2027-01-15"
+    },
+    "id": "apex-falcon",
+    "image": "assets/images/rigs/apex-falcon.webp",
+    "imageAlt": "Cantilever jack-up Apex Falcon elevated on lattice legs over calm turquoise water",
+    "location": "Ras Laffan, Qatar",
+    "name": "Apex Falcon",
+    "quickSpecs": {
+      "maxDrillingDepthFt": 30000,
+      "maxWaterDepthFt": 400,
+      "yearBuilt": 2020
+    },
+    "region": "Middle East",
+    "specSheetUrl": "assets/spec-sheets/apex-falcon.pdf",
+    "status": "Available",
+    "summary": "High-specification cantilever jack-up available for shallow-water development, workover, and platform-support campaigns.",
+    "technicalSpecs": {
+      "accommodation": "150 personnel",
+      "bopRating": "15,000 psi, 13-5/8 in. stack",
+      "classification": "ABS A1, AMS, ACCU, CDS",
+      "derrickCapacity": "1,500 kips",
+      "design": "Baker Marine Pacific Class 400",
+      "dpClass": "Not applicable \u2014 jack-up",
+      "drawworks": "3,000 hp AC drawworks",
+      "mudPumps": "3 \u00d7 2,200 hp triplex pumps",
+      "variableDeckLoad": "7,900 kips"
+    },
+    "type": "Jack-Ups"
+  },
+  {
+    "basin": "Central North Sea mobilization corridor",
+    "contract": {
+      "availabilityNext": "2027-05-15",
+      "dayRateEstimate": 210000,
+      "endDate": "2027-04-30",
+      "operator": "Internal maintenance program",
+      "startDate": "2026-11-01"
+    },
+    "id": "apex-osprey",
+    "image": "assets/images/rigs/apex-osprey.webp",
+    "imageAlt": "Jack-up Apex Osprey elevated above the Cromarty Firth during maintenance in Scotland",
+    "location": "Cromarty Firth, Scotland",
+    "name": "Apex Osprey",
+    "quickSpecs": {
+      "maxDrillingDepthFt": 35000,
+      "maxWaterDepthFt": 450,
+      "yearBuilt": 2018
+    },
+    "region": "North Sea",
+    "specSheetUrl": "assets/spec-sheets/apex-osprey.pdf",
+    "status": "Under Maintenance",
+    "summary": "Harsh-environment jack-up completing leg, cantilever, and drilling-package maintenance ahead of its next North Sea campaign.",
+    "technicalSpecs": {
+      "accommodation": "150 personnel",
+      "bopRating": "15,000 psi, 18-3/4 in. stack",
+      "classification": "DNV 1A1, Self-Elevating Drilling Unit",
+      "derrickCapacity": "1,700 kips",
+      "design": "GustoMSC CJ70-150-MC",
+      "dpClass": "Not applicable \u2014 jack-up",
+      "drawworks": "3,000 hp AC drawworks",
+      "mudPumps": "3 \u00d7 2,200 hp triplex pumps",
+      "variableDeckLoad": "8,600 kips"
+    },
+    "type": "Jack-Ups"
+  },
+  {
+    "basin": "South Oman Basin",
+    "contract": {
+      "availabilityNext": "2027-02-01",
+      "dayRateEstimate": 42000,
+      "endDate": "2027-12-31",
+      "operator": "Available for charter",
+      "startDate": "2027-02-01"
+    },
+    "id": "apex-titan-7",
+    "image": "assets/images/rigs/apex-titan-7.webp",
+    "imageAlt": "Modern AC walking land rig Apex Titan 7 in an arid desert basin at golden hour",
+    "location": "Rub' al Khali, Oman",
+    "name": "Apex Titan 7",
+    "quickSpecs": {
+      "maxDrillingDepthFt": 25000,
+      "maxWaterDepthFt": 0,
+      "yearBuilt": 2023
+    },
+    "region": "Middle East",
+    "specSheetUrl": "assets/spec-sheets/apex-titan-7.pdf",
+    "status": "Available",
+    "summary": "AC walking land rig with automated pipe handling, hybrid power support, and fast pad-to-pad moves for unconventional and deep gas wells.",
+    "technicalSpecs": {
+      "accommodation": "84 personnel camp capacity",
+      "bopRating": "10,000 psi, 13-5/8 in. stack",
+      "classification": "API 4F, 7K, 8C, and 16C compliant",
+      "derrickCapacity": "1,000,000 lb hook load",
+      "design": "1,500 hp AC walking land rig",
+      "dpClass": "Not applicable \u2014 onshore",
+      "drawworks": "1,500 hp AC VFD drawworks",
+      "mudPumps": "3 \u00d7 1,600 hp triplex pumps",
+      "variableDeckLoad": "Not applicable \u2014 pad-based"
+    },
+    "type": "Onshore Land Rigs"
+  },
+  {
+    "basin": "Central Sumatra Basin",
+    "contract": {
+      "availabilityNext": "2027-06-15",
+      "dayRateEstimate": 36000,
+      "endDate": "2027-05-31",
+      "operator": "Confidential onshore operator",
+      "startDate": "2026-06-01"
+    },
+    "id": "apex-nomad-12",
+    "image": "assets/images/rigs/apex-nomad-12.webp",
+    "imageAlt": "Onshore drilling rig Apex Nomad 12 operating on a laterite pad surrounded by Sumatran jungle",
+    "location": "Duri, Sumatra, Indonesia",
+    "name": "Apex Nomad 12",
+    "quickSpecs": {
+      "maxDrillingDepthFt": 20000,
+      "maxWaterDepthFt": 0,
+      "yearBuilt": 2021
+    },
+    "region": "Southeast Asia",
+    "specSheetUrl": "assets/spec-sheets/apex-nomad-12.pdf",
+    "status": "Active / Contracted",
+    "summary": "Fast-moving onshore rig supporting development drilling and workover operations with integrated well-control and digital monitoring.",
+    "technicalSpecs": {
+      "accommodation": "72 personnel camp capacity",
+      "bopRating": "10,000 psi, 13-5/8 in. stack",
+      "classification": "API 4F, 7K, 8C, and 16C compliant",
+      "derrickCapacity": "750,000 lb hook load",
+      "design": "1,200 hp AC fast-moving land rig",
+      "dpClass": "Not applicable \u2014 onshore",
+      "drawworks": "1,200 hp AC VFD drawworks",
+      "mudPumps": "2 \u00d7 1,300 hp triplex pumps",
+      "variableDeckLoad": "Not applicable \u2014 pad-based"
+    },
+    "type": "Onshore Land Rigs"
+  }
+]
