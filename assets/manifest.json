@@ -1,0 +1,111 @@
+{
+  "documents": [
+    "assets/docs/capabilities-deck.pdf",
+    "assets/docs/sustainability-safety-report.pdf",
+    "assets/docs/fleet-status-report.pdf",
+    "assets/docs/quarterly-earnings-summary.pdf",
+    "assets/docs/esg-disclosures.pdf",
+    "assets/spec-sheets/apex-voyager.pdf",
+    "assets/spec-sheets/apex-horizon.pdf",
+    "assets/spec-sheets/apex-sentinel.pdf",
+    "assets/spec-sheets/apex-tempest.pdf",
+    "assets/spec-sheets/apex-falcon.pdf",
+    "assets/spec-sheets/apex-osprey.pdf",
+    "assets/spec-sheets/apex-titan-7.pdf",
+    "assets/spec-sheets/apex-nomad-12.pdf"
+  ],
+  "externalRequests": false,
+  "slots": [
+    {
+      "alt": "Ultra-deepwater drillship illuminated by amber deck lights at twilight",
+      "aspectRatio": "16:9",
+      "file": "assets/images/hero-drillship.webp",
+      "kind": "generated-photorealistic",
+      "slot": "hero"
+    },
+    {
+      "aspectRatio": "4:3",
+      "file": "assets/images/rigs/apex-voyager.webp",
+      "kind": "generated-photorealistic-distinct",
+      "slot": "rig-card-apex-voyager"
+    },
+    {
+      "aspectRatio": "4:3",
+      "file": "assets/images/rigs/apex-horizon.webp",
+      "kind": "generated-photorealistic-distinct",
+      "slot": "rig-card-apex-horizon"
+    },
+    {
+      "aspectRatio": "4:3",
+      "file": "assets/images/rigs/apex-sentinel.webp",
+      "kind": "generated-photorealistic-distinct",
+      "slot": "rig-card-apex-sentinel"
+    },
+    {
+      "aspectRatio": "4:3",
+      "file": "assets/images/rigs/apex-tempest.webp",
+      "kind": "generated-photorealistic-distinct",
+      "slot": "rig-card-apex-tempest"
+    },
+    {
+      "aspectRatio": "4:3",
+      "file": "assets/images/rigs/apex-falcon.webp",
+      "kind": "generated-photorealistic-distinct",
+      "slot": "rig-card-apex-falcon"
+    },
+    {
+      "aspectRatio": "4:3",
+      "file": "assets/images/rigs/apex-osprey.webp",
+      "kind": "generated-photorealistic-distinct",
+      "slot": "rig-card-apex-osprey"
+    },
+    {
+      "aspectRatio": "4:3",
+      "file": "assets/images/rigs/apex-titan-7.webp",
+      "kind": "generated-photorealistic-distinct",
+      "slot": "rig-card-apex-titan-7"
+    },
+    {
+      "aspectRatio": "4:3",
+      "file": "assets/images/rigs/apex-nomad-12.webp",
+      "kind": "generated-photorealistic-distinct",
+      "slot": "rig-card-apex-nomad-12"
+    },
+    {
+      "alt": "Work-class ROV inspecting a deepwater blowout preventer",
+      "aspectRatio": "16:9",
+      "file": "assets/images/services/subsea-rov.webp",
+      "kind": "generated-photorealistic",
+      "slot": "services-subsea-rov"
+    },
+    {
+      "alt": "Operator monitoring drilling data in a digital control room",
+      "aspectRatio": "16:9",
+      "file": "assets/images/services/digital-monitoring.webp",
+      "kind": "generated-photorealistic",
+      "slot": "services-digital-monitoring"
+    },
+    {
+      "alt": "Offshore crew in protective clothing inspecting equipment on a rig deck",
+      "aspectRatio": "4:3",
+      "file": "assets/images/hse-crew.webp",
+      "kind": "generated-photorealistic",
+      "slot": "hse-crew"
+    },
+    {
+      "alt": "Offshore Installation Manager overlooking a helideck and crew helicopter",
+      "aspectRatio": "16:9",
+      "file": "assets/images/careers-oim.webp",
+      "kind": "generated-photorealistic",
+      "slot": "careers-oim"
+    },
+    {
+      "alt": "Stylized world map of Apex operating regions",
+      "aspectRatio": "16:9",
+      "file": "assets/images/operations-map.svg",
+      "kind": "generated-vector-illustration",
+      "slot": "operations-map"
+    }
+  ],
+  "status": "private-draft"
+}
