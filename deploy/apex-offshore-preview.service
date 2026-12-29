@@ -1,0 +1,17 @@
+[Unit]
+Description=Apex Offshore Drilling private draft local preview
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/hatch/workspace/oil-rig-company-site
+ExecStart=/usr/bin/python3 -m http.server 8080 --bind 127.0.0.1
+Restart=on-failure
+RestartSec=2
+TimeoutStopSec=5
+KillMode=control-group
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target
