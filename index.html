@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Apex Offshore Drilling private draft website for deepwater, harsh-environment, jack-up, and onshore drilling services.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Apex Offshore Drilling | Engineering Energy. Deepwater to Onshore.</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="utility-bar" aria-label="Company utility information">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span class="hse-badge"><span class="pulse-dot" aria-hidden="true"></span> TRIR: 0.12 | 4.2M+ LTI-Free Hours</span>
+        <span class="ticker" aria-label="Draft stock ticker placeholder">NYSE: APXD $48.20 <span aria-hidden="true">▲</span><span class="sr-only">up</span></span>
+      </div>
+      <div class="utility-right">
+        <div class="language-selector" aria-label="Language selector">
+          <button type="button" class="language-button is-active" data-language="EN" aria-pressed="true">EN</button>
+          <button type="button" class="language-button" data-language="ES" aria-pressed="false">ES</button>
+          <button type="button" class="language-button" data-language="FR" aria-pressed="false">FR</button>
+          <button type="button" class="language-button" data-language="PT" aria-pressed="false">PT</button>
+        </div>
+        <button type="button" class="utility-link" data-open-modal="crew">Employee / Crew Portal</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Apex Offshore Drilling home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" role="img"><path d="M24 4 42 42h-9L24 19 15 42H6L24 4Z"/><path d="M15 32h18l3 6H12l3-6Z"/></svg>
+        </span>
+        <span class="brand-text"><strong>APEX</strong><small>Offshore Drilling</small></span>
+      </a>
+
+      <button class="mobile-menu-button" id="mobileMenuButton" type="button" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span><span></span><span class="sr-only">Toggle navigation</span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+        <div class="nav-item">
+          <button type="button" class="nav-link" aria-expanded="false">About <span aria-hidden="true">⌄</span></button>
+          <div class="dropdown-menu">
+            <a href="#about">Company overview</a>
+            <a href="#operations">Global operations</a>
+            <a href="#hse">Safety culture</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-link" aria-expanded="false">Rig Fleet <span aria-hidden="true">⌄</span></button>
+          <div class="dropdown-menu">
+            <a href="#fleet">Fleet explorer</a>
+            <a href="#fleet" data-fleet-shortcut="Drillships">Drillships</a>
+            <a href="#fleet" data-fleet-shortcut="Semi-Submersibles">Semi-submersibles</a>
+            <a href="#fleet" data-fleet-shortcut="Jack-Ups">Jack-ups</a>
+            <a href="#fleet" data-fleet-shortcut="Onshore Land Rigs">Onshore land rigs</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-link" aria-expanded="false">Services <span aria-hidden="true">⌄</span></button>
+          <div class="dropdown-menu">
+            <a href="#services">Deepwater drilling</a>
+            <a href="#services">Well intervention</a>
+            <a href="#services">Digital rig monitoring</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-link" aria-expanded="false">HSE &amp; Sustainability <span aria-hidden="true">⌄</span></button>
+          <div class="dropdown-menu">
+            <a href="#hse">Safety performance</a>
+            <a href="#hse">Certifications</a>
+            <a href="#hse">Decarbonization</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-link" aria-expanded="false">Investors <span aria-hidden="true">⌄</span></button>
+          <div class="dropdown-menu">
+            <a href="#investors">Newsroom</a>
+            <a href="assets/docs/fleet-status-report.pdf" download>Fleet status report</a>
+            <a href="assets/docs/esg-disclosures.pdf" download>ESG disclosures</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-link" aria-expanded="false">Careers <span aria-hidden="true">⌄</span></button>
+          <div class="dropdown-menu">
+            <a href="#careers">Open roles</a>
+            <a href="#careers">Offshore rotations</a>
+            <a href="#contact" data-inquiry-shortcut="Supplier / Vendor Registration">Vendor registration</a>
+          </div>
+        </div>
+        <a class="button button-primary nav-cta" href="#contact" data-inquiry-shortcut="Rig Charter / Tender">Request a Quote / Tender</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <img class="hero-image" src="assets/images/hero-drillship.webp" alt="Ultra-deepwater drillship illuminated by amber deck lights against a dark navy ocean at twilight" fetchpriority="high">
+      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="container hero-content reveal">
+        <p class="eyebrow eyebrow-light"><span></span> Private draft · International drilling services</p>
+        <h1 id="heroTitle">Engineering Energy.<br><span>Deepwater to Onshore.</span></h1>
+        <p class="hero-copy">Precision drilling, harsh-environment capability, and safety-led operations across the world’s most demanding basins.</p>
+        <div class="hero-actions">
+          <a class="button button-primary button-large" href="#fleet">Explore Rig Fleet</a>
+          <a class="button button-outline-light button-large" href="assets/docs/capabilities-deck.pdf" download>Download Capabilities Deck</a>
+        </div>
+      </div>
+      <div class="container hero-kpis reveal" aria-label="Key company indicators">
+        <div class="kpi-card"><strong><span data-counter="28">0</span></strong><span>Active Rigs</span></div>
+        <div class="kpi-card"><strong><span data-counter="14">0</span></strong><span>Countries Operating</span></div>
+        <div class="kpi-card"><strong><span data-counter="12000">0</span> ft</strong><span>Max Water Depth</span></div>
+        <div class="kpi-card"><strong><span data-counter="99.4" data-decimals="1">0</span>%</strong><span>Safety Record / Uptime</span></div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="aboutTitle">
+      <div class="container split-heading reveal">
+        <div>
+          <p class="eyebrow"><span></span> About Apex</p>
+          <h2 id="aboutTitle">A drilling partner built for complex wells and uncompromising standards.</h2>
+        </div>
+        <div class="lead-copy">
+          <p>Apex combines modern rigs, experienced crews, and real-time operational intelligence to deliver predictable wells in deepwater, harsh-environment, shallow-water, and onshore settings.</p>
+          <div class="capability-row" aria-label="Core capabilities">
+            <span>DP3 deepwater</span><span>Harsh environment</span><span>Managed pressure</span><span>Digital monitoring</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section fleet-section" id="fleet" aria-labelledby="fleetTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span></span> Interactive Rig Fleet Explorer</p>
+            <h2 id="fleetTitle">Find the right rig for the next campaign.</h2>
+          </div>
+          <p>Filter the eight-rig featured dataset by type, status, and region. Open any rig for technical specifications, contract timing, and a downloadable spec sheet.</p>
+        </div>
+
+        <form class="filter-bar reveal" id="fleetFilters" aria-label="Filter rig fleet">
+          <label class="field">
+            <span>Rig type</span>
+            <select id="typeFilter" name="type">
+              <option value="All">All types</option>
+              <option value="Drillships">Drillships</option>
+              <option value="Semi-Submersibles">Semi-Submersibles</option>
+              <option value="Jack-Ups">Jack-Ups</option>
+              <option value="Onshore Land Rigs">Onshore Land Rigs</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Status</span>
+            <select id="statusFilter" name="status">
+              <option value="All">All statuses</option>
+              <option value="Active / Contracted">Active / Contracted</option>
+              <option value="Available">Available</option>
+              <option value="Warm-Stacked">Warm-Stacked</option>
+              <option value="Under Maintenance">Under Maintenance</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Region</span>
+            <select id="regionFilter" name="region">
+              <option value="All">All regions</option>
+              <option value="West Africa">West Africa</option>
+              <option value="North Sea">North Sea</option>
+              <option value="Gulf of Mexico">Gulf of Mexico</option>
+              <option value="Middle East">Middle East</option>
+              <option value="Southeast Asia">Southeast Asia</option>
+            </select>
+          </label>
+          <label class="field search-field">
+            <span>Search rig or basin</span>
+            <input id="rigSearch" name="search" type="search" placeholder="Try “Voyager” or “Tano”" autocomplete="off">
+          </label>
+          <button class="button button-secondary filter-reset" id="resetFilters" type="button">Reset</button>
+        </form>
+
+        <div class="fleet-meta" aria-live="polite">
+          <p id="fleetResultCount">Loading featured fleet…</p>
+          <p class="data-note">Dataset: <code>src/data/rigs.json</code></p>
+        </div>
+
+        <div class="rig-grid" id="rigGrid" aria-live="polite"></div>
+        <div class="empty-state" id="fleetEmpty" hidden>
+          <h3>No rigs match those filters.</h3>
+          <p>Try a broader region or status, or reset the explorer to view all eight featured rigs.</p>
+          <button class="button button-primary" type="button" id="emptyReset">Reset filters</button>
+        </div>
+        <noscript><p class="noscript-note">Enable JavaScript to use the interactive fleet explorer, spec drawer, and RFQ form.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section operations-section" id="operations" aria-labelledby="operationsTitle">
+      <div class="container">
+        <div class="section-heading section-heading-light reveal">
+          <div>
+            <p class="eyebrow eyebrow-light"><span></span> Global Operations</p>
+            <h2 id="operationsTitle">Regional teams close to the work.</h2>
+          </div>
+          <p>Select a basin to view featured rigs, the regional headquarters, and the local operations contact.</p>
+        </div>
+        <div class="operations-layout reveal">
+          <div class="map-shell">
+            <img src="assets/images/operations-map.svg" alt="Stylized world map showing Apex operating regions" loading="lazy">
+            <button type="button" class="map-pin is-active" style="--x:21%;--y:43%" data-region="Gulf of Mexico" aria-pressed="true"><span></span>Gulf of Mexico</button>
+            <button type="button" class="map-pin" style="--x:50%;--y:27%" data-region="North Sea" aria-pressed="false"><span></span>North Sea</button>
+            <button type="button" class="map-pin" style="--x:52%;--y:56%" data-region="West Africa / Ghana" aria-pressed="false"><span></span>West Africa / Ghana</button>
+            <button type="button" class="map-pin" style="--x:64%;--y:42%" data-region="Middle East" aria-pressed="false"><span></span>Middle East</button>
+            <button type="button" class="map-pin" style="--x:31%;--y:72%" data-region="Brazil" aria-pressed="false"><span></span>Brazil</button>
+          </div>
+          <aside class="region-panel" id="regionPanel" aria-live="polite"></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section services-section" id="services" aria-labelledby="servicesTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span></span> Drilling &amp; Technical Services</p>
+            <h2 id="servicesTitle">Integrated capability from spud to decommissioning.</h2>
+          </div>
+          <p>Select a service line to review the operating model, differentiators, and typical campaign profile.</p>
+        </div>
+
+        <div class="services-layout reveal">
+          <div class="service-tabs" role="tablist" aria-label="Service lines" id="serviceTabs"></div>
+          <article class="service-panel" id="servicePanel" role="tabpanel" aria-live="polite"></article>
+        </div>
+
+        <div class="service-media-grid reveal">
+          <article class="media-card">
+            <img src="assets/images/services/subsea-rov.webp" alt="Work-class ROV inspecting a deepwater blowout preventer with amber lights" loading="lazy">
+            <div><p class="card-kicker">Subsea intervention</p><h3>ROV-supported well integrity</h3><p>Inspection, BOP support, and intervention planning with live subsea visibility.</p></div>
+          </article>
+          <article class="media-card">
+            <img src="assets/images/services/digital-monitoring.webp" alt="Operator monitoring drilling data across a digital control-room display wall" loading="lazy">
+            <div><p class="card-kicker">Digital operations</p><h3>Real-time rig intelligence</h3><p>Drilling parameters, equipment health, and HSE signals in one operational picture.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section hse-section" id="hse" aria-labelledby="hseTitle">
+      <div class="container hse-layout">
+        <div class="hse-media reveal">
+          <img src="assets/images/hse-crew.webp" alt="Offshore engineering crew in amber and navy protective clothing inspecting equipment on a sunlit rig deck" loading="lazy">
+          <div class="hse-media-badge"><strong>412</strong><span>days since last LTI</span></div>
+        </div>
+        <div class="hse-content reveal">
+          <p class="eyebrow"><span></span> HSE &amp; Sustainability</p>
+          <h2 id="hseTitle">Safety is an operating system, not a poster.</h2>
+          <p>Every campaign starts with hazard identification, competency verification, and stop-work authority. Digital monitoring and disciplined maintenance keep people, wells, and the environment protected.</p>
+          <div class="metric-grid">
+            <div class="metric-card"><span class="gauge" style="--value:88%"><strong>0.12</strong></span><span>TRIR</span></div>
+            <div class="metric-card"><span class="gauge" style="--value:76%"><strong>0.08</strong></span><span>LTIF</span></div>
+            <div class="metric-card"><span class="gauge" style="--value:94%"><strong>99.4%</strong></span><span>Uptime</span></div>
+          </div>
+          <div class="certification-row" aria-label="Certifications and memberships">
+            <span>ISO 9001</span><span>ISO 14001</span><span>ISO 45001</span><span>API Spec Q2</span><span>IADC Member</span>
+          </div>
+          <div class="pillar-list">
+            <article><h3>Hybrid power</h3><p>Battery peak-shaving and load optimization reduce fuel burn and engine hours.</p></article>
+            <article><h3>Emissions control</h3><p>Methane detection, flaring reduction, and equipment-health analytics.</p></article>
+            <article><h3>Spill prevention</h3><p>Barrier management, containment readiness, and scenario-based response drills.</p></article>
+          </div>
+          <a class="button button-primary" href="assets/docs/sustainability-safety-report.pdf" download>Download Sustainability &amp; Safety Report</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section investors-section" id="investors" aria-labelledby="investorsTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow"><span></span> Investor Relations &amp; Newsroom</p>
+            <h2 id="investorsTitle">Fleet momentum, contract visibility, disciplined growth.</h2>
+          </div>
+          <div class="investor-links" aria-label="Investor quick links">
+            <a href="assets/docs/quarterly-earnings-summary.pdf" download>Quarterly Earnings</a>
+            <a href="assets/docs/fleet-status-report.pdf" download>Fleet Status Report</a>
+            <a href="assets/docs/esg-disclosures.pdf" download>ESG Disclosures</a>
+          </div>
+        </div>
+        <div class="news-filters reveal" role="group" aria-label="Filter news">
+          <button type="button" class="filter-chip is-active" data-news-filter="All" aria-pressed="true">All</button>
+          <button type="button" class="filter-chip" data-news-filter="Contracts" aria-pressed="false">Contracts</button>
+          <button type="button" class="filter-chip" data-news-filter="Fleet Updates" aria-pressed="false">Fleet Updates</button>
+          <button type="button" class="filter-chip" data-news-filter="Financials" aria-pressed="false">Financials</button>
+        </div>
+        <div class="news-grid reveal" id="newsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section careers-section" id="careers" aria-labelledby="careersTitle">
+      <div class="container">
+        <div class="careers-banner reveal">
+          <img src="assets/images/careers-oim.webp" alt="Offshore Installation Manager overlooking a twilight helideck with a crew transport helicopter in the background" loading="lazy">
+          <div class="careers-overlay">
+            <p class="eyebrow eyebrow-light"><span></span> Careers &amp; Crew Portal</p>
+            <h2 id="careersTitle">Build a career where precision matters.</h2>
+            <p>Onshore engineering, offshore rotations, and leadership pathways across five operating regions.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#openRoles">View Open Positions</a>
+              <button class="button button-outline-light" type="button" data-inquiry-shortcut="Supplier / Vendor Registration">Apply as Vendor / Supplier</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="jobs-heading reveal" id="openRoles">
+          <div><h3>Featured roles</h3><p>Filter by discipline to preview current draft openings.</p></div>
+          <label class="field compact-field"><span>Discipline</span>
+            <select id="jobFilter">
+              <option value="All">All disciplines</option>
+              <option value="Engineering">Engineering</option>
+              <option value="Offshore Leadership">Offshore Leadership</option>
+              <option value="Subsea">Subsea</option>
+              <option value="HSE">HSE</option>
+            </select>
+          </label>
+        </div>
+        <div class="job-grid reveal" id="jobGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contactTitle">
+      <div class="container contact-layout">
+        <div class="offices reveal">
+          <p class="eyebrow eyebrow-light"><span></span> Contact, Tender &amp; RFQ</p>
+          <h2 id="contactTitle">Start the conversation with the right regional team.</h2>
+          <p class="contact-intro">This private draft validates the inquiry locally and does not send email or external requests. Final routing requires your approval.</p>
+          <div class="office-list">
+            <article><h3>Houston — Global HQ</h3><p>1200 Energy Corridor Drive<br>Houston, TX 77079</p><span>Deepwater &amp; corporate tenders</span></article>
+            <article><h3>Aberdeen — North Sea</h3><p>42 Harbour Energy Park<br>Aberdeen AB12 3JG</p><span>Harsh-environment operations</span></article>
+            <article><h3>Takoradi — West Africa</h3><p>Port Industrial Zone<br>Takoradi, Ghana</p><span>Regional operations &amp; logistics</span></article>
+            <article><h3>Dubai — Middle East</h3><p>Jebel Ali Free Zone<br>Dubai, UAE</p><span>Jack-up &amp; onshore campaigns</span></article>
+            <article><h3>Singapore — Southeast Asia</h3><p>8 Tuas Basin Link<br>Singapore 638761</p><span>Fleet support &amp; reactivation</span></article>
+          </div>
+        </div>
+
+        <div class="rfq-card reveal">
+          <form id="rfqForm" novalidate>
+            <div class="form-heading">
+              <div><p class="card-kicker">Request for quotation</p><h3>Tell us about the campaign.</h3></div>
+              <span class="draft-pill">Private draft</span>
+            </div>
+            <div class="form-error-summary" id="rfqErrorSummary" role="alert" hidden></div>
+            <div class="form-grid">
+              <label class="field field-full"><span>Inquiry type *</span>
+                <select id="inquiryType" name="inquiryType" required>
+                  <option value="">Select inquiry type</option>
+                  <option value="Rig Charter / Tender">Rig Charter / Tender</option>
+                  <option value="Investor Relations">Investor Relations</option>
+                  <option value="Supplier / Vendor Registration">Supplier / Vendor Registration</option>
+                  <option value="Media Inquiry">Media Inquiry</option>
+                  <option value="General Support">General Support</option>
+                </select>
+                <small class="field-error" data-error-for="inquiryType"></small>
+              </label>
+              <label class="field"><span>Full name *</span><input id="contactName" name="name" type="text" autocomplete="name" required><small class="field-error" data-error-for="contactName"></small></label>
+              <label class="field"><span>Company *</span><input id="contactCompany" name="company" type="text" autocomplete="organization" required><small class="field-error" data-error-for="contactCompany"></small></label>
+              <label class="field"><span>Work email *</span><input id="contactEmail" name="email" type="email" autocomplete="email" required><small class="field-error" data-error-for="contactEmail"></small></label>
+              <label class="field"><span>Phone</span><input id="contactPhone" name="phone" type="tel" autocomplete="tel"></label>
+              <label class="field field-full"><span>Selected rig</span>
+                <select id="selectedRig" name="selectedRig"><option value="">No specific rig selected</option></select>
+              </label>
+            </div>
+
+            <fieldset class="tender-fields" id="tenderFields" hidden>
+              <legend>Tender details</legend>
+              <div class="form-grid">
+                <label class="field"><span>Target region *</span>
+                  <select id="targetRegion" name="targetRegion">
+                    <option value="">Select region</option><option>West Africa</option><option>North Sea</option><option>Gulf of Mexico</option><option>Middle East</option><option>Southeast Asia</option><option>Brazil</option>
+                  </select><small class="field-error" data-error-for="targetRegion"></small>
+                </label>
+                <label class="field"><span>Estimated project start *</span><input id="projectStart" name="projectStart" type="date"><small class="field-error" data-error-for="projectStart"></small></label>
+                <label class="field"><span>Required rig type *</span>
+                  <select id="requiredRigType" name="requiredRigType">
+                    <option value="">Select rig type</option><option>Drillships</option><option>Semi-Submersibles</option><option>Jack-Ups</option><option>Onshore Land Rigs</option>
+                  </select><small class="field-error" data-error-for="requiredRigType"></small>
+                </label>
+                <label class="field"><span>Water depth (ft)</span><input id="waterDepth" name="waterDepth" type="number" min="0" step="50" inputmode="numeric" placeholder="0 for onshore"><small class="field-error" data-error-for="waterDepth"></small></label>
+              </div>
+            </fieldset>
+
+            <label class="field field-full"><span>Message *</span>
+              <textarea id="contactMessage" name="message" rows="5" required placeholder="Campaign scope, timing, location, and technical requirements"></textarea>
+              <small class="field-error" data-error-for="contactMessage"></small>
+            </label>
+            <label class="consent-row">
+              <input id="contactConsent" type="checkbox" required>
+              <span>I understand this private draft does not transmit the inquiry. *</span>
+            </label>
+            <small class="field-error" data-error-for="contactConsent"></small>
+            <button class="button button-primary button-large form-submit" type="submit">Validate Draft Inquiry</button>
+            <p class="form-note">No email, CRM record, or external request is created in this draft state.</p>
+          </form>
+
+          <div class="rfq-success" id="rfqSuccess" hidden tabindex="-1" aria-live="polite">
+            <span class="success-icon" aria-hidden="true">✓</span>
+            <p class="card-kicker">Draft inquiry validated</p>
+            <h3>Ready for your review.</h3>
+            <p id="rfqSuccessCopy"></p>
+            <dl class="success-details" id="rfqSuccessDetails"></dl>
+            <div class="success-actions">
+              <button class="button button-primary" type="button" id="editInquiry">Edit inquiry</button>
+              <button class="button button-secondary" type="button" id="newInquiry">Start another</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#top" aria-label="Back to top">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 4 42 42h-9L24 19 15 42H6L24 4Z"/><path d="M15 32h18l3 6H12l3-6Z"/></svg></span>
+          <span class="brand-text"><strong>APEX</strong><small>Offshore Drilling</small></span>
+        </a>
+        <p>Engineering energy with precision, scale, and safety—from deepwater to onshore.</p>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <label for="newsletterEmail">Fleet Status Report updates</label>
+          <div><input id="newsletterEmail" type="email" placeholder="Work email" autocomplete="email"><button type="submit">Subscribe</button></div>
+          <small id="newsletterMessage" aria-live="polite"></small>
+        </form>
+      </div>
+      <nav aria-label="Company footer links"><h3>Company</h3><a href="#about">About Apex</a><a href="#operations">Global operations</a><a href="#investors">Newsroom</a><a href="#careers">Careers</a></nav>
+      <nav aria-label="Fleet and services footer links"><h3>Fleet &amp; Services</h3><a href="#fleet">Rig fleet explorer</a><a href="#services">Drilling services</a><a href="#services">Well intervention</a><a href="#contact">Request a quote</a></nav>
+      <nav aria-label="Governance and HSE footer links"><h3>Governance &amp; HSE</h3><a href="#hse">Safety performance</a><a href="assets/docs/esg-disclosures.pdf" download>ESG disclosures</a><button type="button" data-legal="ethics">Ethics hotline</button><button type="button" data-legal="anti-bribery">Anti-bribery policy</button></nav>
+      <nav aria-label="Quick access footer links"><h3>Quick Access</h3><button type="button" data-open-modal="crew">Crew portal</button><a href="assets/docs/capabilities-deck.pdf" download>Capabilities deck</a><a href="assets/docs/fleet-status-report.pdf" download>Fleet status report</a><a href="#contact">Contact</a></nav>
+    </div>
+    <div class="container legal-strip">
+      <span>© <span id="currentYear"></span> Apex Offshore Drilling. Private draft.</span>
+      <div>
+        <button type="button" data-legal="privacy">Privacy Policy</button>
+        <button type="button" data-legal="modern-slavery">Modern Slavery Statement</button>
+        <button type="button" data-legal="anti-bribery">Anti-Bribery &amp; Corruption</button>
+        <button type="button" data-legal="ethics">Whistleblower / Ethics Hotline</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="drawer-overlay" id="drawerOverlay" hidden></div>
+  <aside class="spec-drawer" id="specDrawer" aria-hidden="true" aria-labelledby="drawerTitle" role="dialog" aria-modal="true">
+    <button class="icon-button drawer-close" id="drawerClose" type="button" aria-label="Close rig specifications">×</button>
+    <div id="drawerContent"></div>
+  </aside>
+
+  <div class="modal-overlay" id="modalOverlay" hidden>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="icon-button modal-close" id="modalClose" type="button" aria-label="Close dialog">×</button>
+      <div id="modalContent"></div>
+    </section>
+  </div>
+
+  <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+  <script id="rigsFallback" type="application/json">[{"basin":"Green Canyon","contract":{"availabilityNext":"2028-03-01","dayRateEstimate":485000,"endDate":"2028-02-29","operator":"Confidential deepwater operator","startDate":"2026-03-01"},"id":"apex-voyager","image":"assets/images/rigs/apex-voyager.webp","imageAlt":"Ultra-deepwater drillship Apex Voyager illuminated at twilight in the Gulf of Mexico","location":"Green Canyon, Gulf of Mexico","name":"Apex Voyager","quickSpecs":{"maxDrillingDepthFt":40000,"maxWaterDepthFt":12000,"yearBuilt":2022},"region":"Gulf of Mexico","specSheetUrl":"assets/spec-sheets/apex-voyager.pdf","status":"Active / Contracted","summary":"Seventh-generation dual-activity drillship configured for high-pressure deepwater development and complex subsea completions.","technicalSpecs":{"accommodation":"200 personnel","bopRating":"15,000 psi, 18-3/4 in. seven-ram stack","classification":"ABS A1, AMS, ACCU, DPS-3","derrickCapacity":"1,400 short tons","design":"Samsung 96K dual-activity drillship","dpClass":"DP3","drawworks":"3,000 hp active heave-compensated","mudPumps":"4 \u00d7 2,200 hp triplex pumps","variableDeckLoad":"25,000 metric tons"},"type":"Drillships"},{"basin":"Tano Basin","contract":{"availabilityNext":"2027-04-15","dayRateEstimate":390000,"endDate":"2027-03-31","operator":"Uncontracted \u2014 warm-stack preservation","startDate":"2026-09-15"},"id":"apex-horizon","image":"assets/images/rigs/apex-horizon.webp","imageAlt":"Warm-stacked drillship Apex Horizon at anchor off Takoradi, Ghana, with a supply vessel alongside","location":"Takoradi anchorage, Ghana","name":"Apex Horizon","quickSpecs":{"maxDrillingDepthFt":35000,"maxWaterDepthFt":10000,"yearBuilt":2019},"region":"West Africa","specSheetUrl":"assets/spec-sheets/apex-horizon.pdf","status":"Warm-Stacked","summary":"Warm-stacked ultra-deepwater drillship maintained with core marine crew and preserved drilling systems for rapid reactivation.","technicalSpecs":{"accommodation":"180 personnel","bopRating":"15,000 psi, 18-3/4 in. six-ram stack","classification":"DNV 1A1, DYNPOS-AUTRO, DRILL","derrickCapacity":"1,250 short tons","design":"Daewoo 12000 enhanced drillship","dpClass":"DP3","drawworks":"2,700 hp active heave-compensated","mudPumps":"4 \u00d7 2,200 hp triplex pumps","variableDeckLoad":"22,000 metric tons"},"type":"Drillships"},{"basin":"Halten Terrace","contract":{"availabilityNext":"2027-11-15","dayRateEstimate":455000,"endDate":"2027-10-31","operator":"Confidential North Sea operator","startDate":"2025-11-01"},"id":"apex-sentinel","image":"assets/images/rigs/apex-sentinel.webp","imageAlt":"Harsh-environment semi-submersible Apex Sentinel operating in choppy North Sea water","location":"Norwegian Sea, Norway","name":"Apex Sentinel","quickSpecs":{"maxDrillingDepthFt":40000,"maxWaterDepthFt":10000,"yearBuilt":2021},"region":"North Sea","specSheetUrl":"assets/spec-sheets/apex-sentinel.pdf","status":"Active / Contracted","summary":"Harsh-environment semi-submersible engineered for year-round Norwegian Sea drilling, winterization, and high deck-load operations.","technicalSpecs":{"accommodation":"160 personnel","bopRating":"15,000 psi, 18-3/4 in. seven-ram stack","classification":"DNV 1A1, DYNPOS-AUTRO, DRILL(N)","derrickCapacity":"1,400 short tons","design":"Moss Maritime CS60E semi-submersible","dpClass":"DP3 with 12-point mooring assist","drawworks":"3,000 hp active heave-compensated","mudPumps":"4 \u00d7 2,200 hp triplex pumps","variableDeckLoad":"7,500 metric tons"},"type":"Semi-Submersibles"},{"basin":"Malay Basin mobilization corridor","contract":{"availabilityNext":"2027-03-20","dayRateEstimate":310000,"endDate":"2027-02-28","operator":"Uncontracted \u2014 warm-stack preservation","startDate":"2026-08-01"},"id":"apex-tempest","image":"assets/images/rigs/apex-tempest.webp","imageAlt":"Semi-submersible Apex Tempest warm-stacked at a Singapore anchorage at dawn","location":"Singapore anchorage","name":"Apex Tempest","quickSpecs":{"maxDrillingDepthFt":30000,"maxWaterDepthFt":8000,"yearBuilt":2016},"region":"Southeast Asia","specSheetUrl":"assets/spec-sheets/apex-tempest.pdf","status":"Warm-Stacked","summary":"DP semi-submersible in warm-stack condition with preserved marine systems and a scoped reactivation program for regional campaigns.","technicalSpecs":{"accommodation":"150 personnel","bopRating":"15,000 psi, 18-3/4 in. six-ram stack","classification":"ABS A1, AMS, ACCU, DPS-3","derrickCapacity":"1,100 short tons","design":"GVA 7500 semi-submersible","dpClass":"DP3","drawworks":"2,700 hp active heave-compensated","mudPumps":"3 \u00d7 2,200 hp triplex pumps","variableDeckLoad":"6,800 metric tons"},"type":"Semi-Submersibles"},{"basin":"North Field offshore sector","contract":{"availabilityNext":"2027-01-15","dayRateEstimate":165000,"endDate":"2027-12-31","operator":"Available for charter","startDate":"2027-01-15"},"id":"apex-falcon","image":"assets/images/rigs/apex-falcon.webp","imageAlt":"Cantilever jack-up Apex Falcon elevated on lattice legs over calm turquoise water","location":"Ras Laffan, Qatar","name":"Apex Falcon","quickSpecs":{"maxDrillingDepthFt":30000,"maxWaterDepthFt":400,"yearBuilt":2020},"region":"Middle East","specSheetUrl":"assets/spec-sheets/apex-falcon.pdf","status":"Available","summary":"High-specification cantilever jack-up available for shallow-water development, workover, and platform-support campaigns.","technicalSpecs":{"accommodation":"150 personnel","bopRating":"15,000 psi, 13-5/8 in. stack","classification":"ABS A1, AMS, ACCU, CDS","derrickCapacity":"1,500 kips","design":"Baker Marine Pacific Class 400","dpClass":"Not applicable \u2014 jack-up","drawworks":"3,000 hp AC drawworks","mudPumps":"3 \u00d7 2,200 hp triplex pumps","variableDeckLoad":"7,900 kips"},"type":"Jack-Ups"},{"basin":"Central North Sea mobilization corridor","contract":{"availabilityNext":"2027-05-15","dayRateEstimate":210000,"endDate":"2027-04-30","operator":"Internal maintenance program","startDate":"2026-11-01"},"id":"apex-osprey","image":"assets/images/rigs/apex-osprey.webp","imageAlt":"Jack-up Apex Osprey elevated above the Cromarty Firth during maintenance in Scotland","location":"Cromarty Firth, Scotland","name":"Apex Osprey","quickSpecs":{"maxDrillingDepthFt":35000,"maxWaterDepthFt":450,"yearBuilt":2018},"region":"North Sea","specSheetUrl":"assets/spec-sheets/apex-osprey.pdf","status":"Under Maintenance","summary":"Harsh-environment jack-up completing leg, cantilever, and drilling-package maintenance ahead of its next North Sea campaign.","technicalSpecs":{"accommodation":"150 personnel","bopRating":"15,000 psi, 18-3/4 in. stack","classification":"DNV 1A1, Self-Elevating Drilling Unit","derrickCapacity":"1,700 kips","design":"GustoMSC CJ70-150-MC","dpClass":"Not applicable \u2014 jack-up","drawworks":"3,000 hp AC drawworks","mudPumps":"3 \u00d7 2,200 hp triplex pumps","variableDeckLoad":"8,600 kips"},"type":"Jack-Ups"},{"basin":"South Oman Basin","contract":{"availabilityNext":"2027-02-01","dayRateEstimate":42000,"endDate":"2027-12-31","operator":"Available for charter","startDate":"2027-02-01"},"id":"apex-titan-7","image":"assets/images/rigs/apex-titan-7.webp","imageAlt":"Modern AC walking land rig Apex Titan 7 in an arid desert basin at golden hour","location":"Rub' al Khali, Oman","name":"Apex Titan 7","quickSpecs":{"maxDrillingDepthFt":25000,"maxWaterDepthFt":0,"yearBuilt":2023},"region":"Middle East","specSheetUrl":"assets/spec-sheets/apex-titan-7.pdf","status":"Available","summary":"AC walking land rig with automated pipe handling, hybrid power support, and fast pad-to-pad moves for unconventional and deep gas wells.","technicalSpecs":{"accommodation":"84 personnel camp capacity","bopRating":"10,000 psi, 13-5/8 in. stack","classification":"API 4F, 7K, 8C, and 16C compliant","derrickCapacity":"1,000,000 lb hook load","design":"1,500 hp AC walking land rig","dpClass":"Not applicable \u2014 onshore","drawworks":"1,500 hp AC VFD drawworks","mudPumps":"3 \u00d7 1,600 hp triplex pumps","variableDeckLoad":"Not applicable \u2014 pad-based"},"type":"Onshore Land Rigs"},{"basin":"Central Sumatra Basin","contract":{"availabilityNext":"2027-06-15","dayRateEstimate":36000,"endDate":"2027-05-31","operator":"Confidential onshore operator","startDate":"2026-06-01"},"id":"apex-nomad-12","image":"assets/images/rigs/apex-nomad-12.webp","imageAlt":"Onshore drilling rig Apex Nomad 12 operating on a laterite pad surrounded by Sumatran jungle","location":"Duri, Sumatra, Indonesia","name":"Apex Nomad 12","quickSpecs":{"maxDrillingDepthFt":20000,"maxWaterDepthFt":0,"yearBuilt":2021},"region":"Southeast Asia","specSheetUrl":"assets/spec-sheets/apex-nomad-12.pdf","status":"Active / Contracted","summary":"Fast-moving onshore rig supporting development drilling and workover operations with integrated well-control and digital monitoring.","technicalSpecs":{"accommodation":"72 personnel camp capacity","bopRating":"10,000 psi, 13-5/8 in. stack","classification":"API 4F, 7K, 8C, and 16C compliant","derrickCapacity":"750,000 lb hook load","design":"1,200 hp AC fast-moving land rig","dpClass":"Not applicable \u2014 onshore","drawworks":"1,200 hp AC VFD drawworks","mudPumps":"2 \u00d7 1,300 hp triplex pumps","variableDeckLoad":"Not applicable \u2014 pad-based"},"type":"Onshore Land Rigs"}]</script>
+  <script src="src/app.js" defer></script>
+</body>
+</html>

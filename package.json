@@ -1,0 +1,14 @@
+{
+  "description": "Private draft enterprise website for an international oil rig and drilling services company.",
+  "name": "apex-offshore-drilling-private-draft",
+  "private": true,
+  "scripts": {
+    "browser-check": "node scripts/browser-check.mjs",
+    "generate-docs": "python3 scripts/generate-docs.py",
+    "prepare-assets": "python3 scripts/prepare-assets.py",
+    "start": "python3 -m http.server 8080 --bind 127.0.0.1",
+    "sync-rigs": "python3 scripts/sync-rigs-fallback.py",
+    "verify": "python3 scripts/verify-site.py"
+  },
+  "version": "0.1.0"
+}
